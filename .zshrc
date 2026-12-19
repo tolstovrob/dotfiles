@@ -141,3 +141,7 @@ TYPEWRITTEN_CURSOR="beam"
 
 autoload -U promptinit; promptinit
 prompt typewritten
+export PATH="$HOME/.local/bin:$PATH"
+
+# Load Angular CLI autocompletion.
+source <(ng completion script)
